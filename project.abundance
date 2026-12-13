@@ -66,16 +66,16 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0225,
+          "y": 0.1364,
           "uniqueID": "id-1202",
           "name": "metal_tip_length",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0225,
+          "y": 0.2182,
           "uniqueID": "id-1203",
           "name": "nc_length",
           "options": []
@@ -122,8 +122,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.3385,
+          "x": 0.0225,
+          "y": 0.3,
           "uniqueID": "id-1206",
           "name": "nc_diamter",
           "options": []
@@ -152,16 +152,16 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.4308,
+          "x": 0.0225,
+          "y": 0.3819,
           "uniqueID": "id-1208",
           "name": "shoulder_length",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.5231,
+          "x": 0.0225,
+          "y": 0.4637,
           "uniqueID": "id-1209",
           "name": "shoulder_diameter",
           "options": []
@@ -557,8 +557,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.6154,
+          "x": 0.0225,
+          "y": 0.5455,
           "uniqueID": "id-1230",
           "name": "wall_thickness",
           "options": []
@@ -758,16 +758,16 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0225,
+              "y": 0.1364,
               "uniqueID": "id-1240",
               "name": "anchor_length",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0225,
+              "y": 0.2182,
               "uniqueID": "id-1241",
               "name": "anchor_diameter",
               "options": []
@@ -1022,8 +1022,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0225,
+              "y": 0.1364,
               "uniqueID": "id-1254",
               "name": "Geometry",
               "type": "number",
@@ -1031,8 +1031,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0225,
+              "y": 0.2182,
               "uniqueID": "id-1255",
               "name": "Offset",
               "type": "number",
@@ -1040,8 +1040,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0225,
+              "y": 0.3,
               "uniqueID": "id-1256",
               "name": "Angle X",
               "type": "number",
@@ -1049,8 +1049,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.4308,
+              "x": 0.0225,
+              "y": 0.3819,
               "uniqueID": "id-1257",
               "name": "Angle Z",
               "type": "number",
@@ -1058,8 +1058,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.5231,
+              "x": 0.0225,
+              "y": 0.4637,
               "uniqueID": "id-1258",
               "name": "Angle Y",
               "type": "number",
@@ -1240,9 +1240,9 @@
             "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.svg?sanitize=true",
             "isLocal": false
           },
+          "lastReloadedFromGithubAt": 1790377716777,
           "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1790377716777
+          "fileTypeVersion": 1
         },
         {
           "atomType": "Molecule",
@@ -1715,24 +1715,24 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0225,
+              "y": 0.1364,
               "uniqueID": "id-1595",
               "name": "Length",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0225,
+              "y": 0.2182,
               "uniqueID": "id-1596",
               "name": "Outer_Diameter",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0225,
+              "y": 0.3,
               "uniqueID": "id-1597",
               "name": "C",
               "options": []
@@ -1786,9 +1786,9 @@
             "svgURL": "https://raw.githubusercontent.com/Moldudley/Nosecone_Haack_Series_notHollow/master/project.svg?sanitize=true",
             "isLocal": false
           },
+          "lastReloadedFromGithubAt": 1790550291810,
           "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1790550291810
+          "fileTypeVersion": 1
         },
         {
           "atomType": "GitHubMolecule",
@@ -1849,24 +1849,24 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0225,
+              "y": 0.1364,
               "uniqueID": "id-2239",
               "name": "Length",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0225,
+              "y": 0.2182,
               "uniqueID": "id-2240",
               "name": "Outer_Diameter",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0225,
+              "y": 0.3,
               "uniqueID": "id-2241",
               "name": "C",
               "options": []
@@ -1920,9 +1920,9 @@
             "svgURL": "https://raw.githubusercontent.com/Moldudley/Nosecone_Haack_Series_notHollow/master/project.svg?sanitize=true",
             "isLocal": false
           },
+          "lastReloadedFromGithubAt": 1790574142804,
           "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1790574142804
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -2259,8 +2259,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0225,
+          "y": 0.1364,
           "uniqueID": "id-1615",
           "name": "Geometry",
           "type": "number",
@@ -2268,8 +2268,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0225,
+          "y": 0.2182,
           "uniqueID": "id-1616",
           "name": "Offset",
           "type": "number",
@@ -2277,8 +2277,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.3385,
+          "x": 0.0225,
+          "y": 0.3,
           "uniqueID": "id-1617",
           "name": "Angle X",
           "type": "number",
@@ -2286,8 +2286,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.4308,
+          "x": 0.0225,
+          "y": 0.3819,
           "uniqueID": "id-1618",
           "name": "Angle Z",
           "type": "number",
@@ -2295,8 +2295,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.5231,
+          "x": 0.0225,
+          "y": 0.4637,
           "uniqueID": "id-1619",
           "name": "Angle Y",
           "type": "number",
@@ -2477,9 +2477,9 @@
         "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.svg?sanitize=true",
         "isLocal": false
       },
+      "lastReloadedFromGithubAt": 1790550499699,
       "unitsKey": "MM",
-      "fileTypeVersion": 1,
-      "lastReloadedFromGithubAt": 1790550499699
+      "fileTypeVersion": 1
     },
     {
       "atomType": "Difference",
@@ -3056,8 +3056,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0225,
+          "y": 0.1364,
           "uniqueID": "id-2663",
           "name": "Geometry",
           "type": "number",
@@ -3065,8 +3065,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0225,
+          "y": 0.2182,
           "uniqueID": "id-2664",
           "name": "Offset",
           "type": "number",
@@ -3074,8 +3074,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.3385,
+          "x": 0.0225,
+          "y": 0.3,
           "uniqueID": "id-2665",
           "name": "Angle X",
           "type": "number",
@@ -3083,8 +3083,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.4308,
+          "x": 0.0225,
+          "y": 0.3819,
           "uniqueID": "id-2666",
           "name": "Angle Z",
           "type": "number",
@@ -3092,8 +3092,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.5231,
+          "x": 0.0225,
+          "y": 0.4637,
           "uniqueID": "id-2667",
           "name": "Angle Y",
           "type": "number",
@@ -3274,9 +3274,9 @@
         "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.svg?sanitize=true",
         "isLocal": false
       },
+      "lastReloadedFromGithubAt": 1790825057064,
       "unitsKey": "MM",
-      "fileTypeVersion": 1,
-      "lastReloadedFromGithubAt": 1790825057064
+      "fileTypeVersion": 1
     },
     {
       "atomType": "Difference",
@@ -3912,8 +3912,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.6,
-      "y": 0.8,
+      "x": 0.5586,
+      "y": 0.769,
       "uniqueID": "id-2924",
       "ioValues": [
         {
@@ -4076,6 +4076,11 @@
       "ap2ID": "id-2831"
     },
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2831",
+      "ap2ID": "id-2841"
+    },
+    {
       "ap2Name": "retain",
       "ap1ID": "id-2831",
       "ap2ID": "id-2924"
@@ -4124,11 +4129,6 @@
       "ap2Name": "Shape 1",
       "ap1ID": "id-2924",
       "ap2ID": "id-2928"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-2928",
-      "ap2ID": "id-2841"
     }
   ],
   "unitsKey": "Inches",
