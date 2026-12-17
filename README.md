@@ -1,16 +1,15 @@
 # Abundance CAD
 
-All of my Abundance CAD projects in one place. Each folder is a copy of one of my original repos, which are unchanged and still live at `github.com/Moldudley/<folder name>`.
+All of my Abundance CAD projects in one place. Each folder is a copy of one of my original repos, which are unchanged and still live
 
-## Rocket & nose cone
+## Tools
 
 | Project | Preview |
 |---|---|
-| [Model_rocket](Model_rocket/) | <img src="Model_rocket/project.png" width="160"> |
-| [Model_rocket-copyforsimscale](Model_rocket-copyforsimscale/) | <img src="Model_rocket-copyforsimscale/project.svg" width="160"> |
 | [Nosecone_Haack_Series](Nosecone_Haack_Series/) | <img src="Nosecone_Haack_Series/project.png" width="160"> |
 | [Nosecone_Haack_Series_notHollow](Nosecone_Haack_Series_notHollow/) | <img src="Nosecone_Haack_Series_notHollow/project.png" width="160"> |
 | [naca_profile](naca_profile/) | <img src="naca_profile/project.png" width="160"> |
+| [split_body](split_body/) | <img src="split_body/project.png" width="160"> |
 
 ## Molds
 
@@ -22,15 +21,17 @@ All of my Abundance CAD projects in one place. Each folder is a copy of one of m
 | [nosecone_mold_TR1](nosecone_mold_TR1/) | <img src="nosecone_mold_TR1/project.svg" width="160"> |
 | [real_boattail_mold_](real_boattail_mold_/) | <img src="real_boattail_mold_/project.png" width="160"> |
 | [mold_split](mold_split/) | <img src="mold_split/project.svg" width="160"> |
-| [split_body](split_body/) | <img src="split_body/project.png" width="160"> |
 
 ## Other
 
 | Project | Preview |
 |---|---|
+| [snap_pin](snap_pin/) | <img src="snap_pin/project.svg" width="160"> |
+| [Model_rocket](Model_rocket/) | <img src="Model_rocket/project.png" width="160"> |
+| [Model_rocket-copyforsimscale](Model_rocket-copyforsimscale/) | <img src="Model_rocket-copyforsimscale/project.svg" width="160"> |
 | [pcb_outline](pcb_outline/) | <img src="pcb_outline/project.png" width="160"> |
 | [phone_holder_v2](phone_holder_v2/) | <img src="phone_holder_v2/project.png" width="160"> |
-| [snap_pin](snap_pin/) | <img src="snap_pin/project.svg" width="160"> |
+
 
 ## Notes
 
